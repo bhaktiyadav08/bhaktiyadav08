@@ -27,7 +27,6 @@
   <img src="./profile/top-langs.svg" height="165"/>
 </p>
 
-
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhaktiyadav)
